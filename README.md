@@ -1,3 +1,4 @@
+> 🌐 English edition: [english/README.md](english/README.md)
 # cpp-lab
 
 **C++ の並行処理（スレッド）を、ブラウザだけで学ぶ演習集です。**
